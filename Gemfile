@@ -45,7 +45,7 @@ gem "simple_form"
 gem "dotenv-rails"
 gem "cloudinary"
 gem "azure_tts"
-gem "google-cloud-speech", "~> 1.7", ">= 1.7.1"
+gem "google-cloud-speech", "~> 2.0"
 gem "ffprober"
 
 group :development, :test do
